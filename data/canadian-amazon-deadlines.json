@@ -39,6 +39,16 @@
       "baregold_guide": "https://baregold.ca/amazon-supply-chain-canada"
     },
     {
+      "id": "health-canada-cosmetic-fragrance-allergens-2026",
+      "date": "2026-04-12",
+      "status": "active",
+      "authority": "Health Canada (Cosmetic Regulations C.R.C., c. 869)",
+      "title": "Mandatory Fragrance Allergen INCI Disclosure on Cosmetic Labels & CNF",
+      "summary": "Listed fragrance allergens exceeding 0.001% in leave-on cosmetics or 0.01% in rinse-off cosmetics must be disclosed individually by INCI name on product labels and in Section 5 of the Health Canada Cosmetic Notification Form (CNF), with expanded allergen lists phasing in over subsequent milestones.",
+      "primary_source": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/notification-of-cosmetics.html",
+      "baregold_guide": "https://baregold.ca/guides/amazon-ca-npn-not-an-nhp"
+    },
+    {
       "id": "amazon-ca-fba-prep-ended",
       "date": "2026-07-01",
       "status": "active",

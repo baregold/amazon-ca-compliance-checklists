@@ -2,7 +2,7 @@
 
 Open-source operational checklists, decision tables, and machine-readable regulatory deadline data for natural health product (NHP), dietary supplement, beauty, and personal-care brands selling on **Amazon.ca** (and expanding from the US into Canada).
 
-Maintained by **[BareGold Inc.](https://baregold.ca)** (Barrie, Ontario — operating health and personal-care brands on Amazon.ca and Amazon.com since 2017) alongside **[ProductCompliance.ca](https://productcompliance.ca)** (software for preparing Health Canada Class I and Class II NHP product licence application documents).
+Maintained by **[BareGold Inc.](https://baregold.ca)** (Barrie, Ontario — operating health, supplement, beauty, and personal-care brands on Amazon.ca and Amazon.com since 2017). See our [1m44s client page walkthrough](https://baregold.ca/walkthrough), [flat-fee Amazon PPC in Canada](https://baregold.ca/amazon-ppc-canada), and [Amazon.ca compliance appeals](https://baregold.ca/amazon-compliance-appeals-canada).
 
 ---
 
@@ -27,6 +27,7 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 | --- | --- | --- | --- |
 | **Active now** | CBSA | **CARM Client Portal** registration mandatory for commercial importers & NRIs; RPP financial security applies if enrolling in Release Prior to Payment (50% peak monthly AR, CAD 5,000 minimum surety bond, or 100% cash deposit) | Importers cannot rely on a customs broker's bond for RPP clearance into Canadian FBA |
 | **Feb 16, 2026** | Health Canada (NNHPD) | **Foreign Site Reference Number (FSRN)** process ended; foreign warehouses removed from site licences | Foreign manufacturer/packager/labeller GMP evidence must be submitted directly on the Canadian importer's Site Licence |
+| **Apr 12, 2026** | Health Canada (Cosmetics) | **Fragrance allergen INCI disclosure** mandatory on cosmetic labels & CNF Section 5 (>0.001% leave-on / >0.01% rinse-off) | Beauty & personal-care labels and Cosmetic Notification Forms must list triggering fragrance allergens individually |
 | **Jul 1, 2026** | Amazon Canada | **Amazon.ca FBA Prep & Item Labelling Services ended** (US ended Jan 1, 2026) | Every unit must be prepped, bagged, labelled, and lot/expiry marked at origin or a Canadian 3PL before reaching FBA |
 | **Jun 1, 2027** | Quebec (OQLF / Charter C-11) | **End of Bill 96 transition period** for pre-June 1, 2025 compliant stock containing untranslated generic/descriptive English words inside trademarks | New print runs, equal French prominence, Art. 51 inserts/QR manuals, and Art. 52 French listings are required **immediately** |
 | **Dec 31, 2027** | Health Canada | Recommended transition date for **sports electrolyte products in food formats** moving from NHP (NPN) to Supplemented Foods | Brands holding legacy NPNs on drink mixes / electrolyte bars should plan packaging transitions early |
@@ -40,6 +41,8 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 2. **[Quebec Bill 96 Packaging, Trademarks & Amazon.ca Listing Checklist](./checklists/02-quebec-bill-96-packaging-and-listings.md)** — Separating immediate Charter of the French Language duties from the June 1, 2027 pre-2025 inventory sell-through window.
 3. **[CBSA CARM & Cross-Border US-to-Canada FBA Supply Chain Checklist](./checklists/03-cbsa-carm-and-us-to-canada-fba-supply-chain.md)** — Importer of Record, Non-Resident Importer limits for NHPs, Site Licences, 3PL prep, and FEFO lot/expiry controls.
 4. **[Amazon.ca Suppression & Compliance Appeal Evidence Pack](./checklists/04-amazon-ca-suppression-appeal-evidence-pack.md)** — Exact Seller Central attributes, six-sided physical packaging photos, and non-NHP misclassification escalation structure.
+5. **[Health Canada Site Licence & Post-FSRN Foreign GMP Checklist](./checklists/05-health-canada-site-licence-and-post-fsrn-gmp.md)** — Navigating Health Canada's February 16, 2026 FSRN discontinuation, Canadian Site-Licensed importers, and direct foreign GMP dossiers.
+6. **[Health Canada Cosmetic Notification (CNF) & 2026 Fragrance Allergens Checklist](./checklists/06-health-canada-cosmetic-notification-cnf-amazon-ca.md)** — 10-day CNF filing, Hotlist screening, April 12, 2026 fragrance allergen thresholds, and avoiding wrongful NPN suppressions.
 
 ---
 
@@ -50,7 +53,9 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 - [Cross-Border Amazon Canada–US Supply Chain & CBSA CARM Guide](https://baregold.ca/guides/cross-border-amazon-canada-us-supply-chain)
 - [Amazon.ca NPN Missing or Invalid: Troubleshooting Guide](https://baregold.ca/guides/amazon-ca-npn-missing-invalid)
 - [Amazon.ca Asks for an NPN on a Non-NHP Product (Cosmetics & Foods)](https://baregold.ca/guides/amazon-ca-npn-not-an-nhp)
-- [Preparing New Class I / Class II Health Canada NHP Licence Application Docs](https://productcompliance.ca/en) *(separate BareGold software; Health Canada alone reviews applications and issues NPNs)*
+- [Flat-Fee Amazon PPC Management in Canada for Health Brands](https://baregold.ca/amazon-ppc-canada)
+- [Expand a US Health or Beauty Brand to Amazon.ca](https://baregold.ca/us-brands-amazon-canada)
+- [Amazon.ca Compliance & Listing Suppression Appeals](https://baregold.ca/amazon-compliance-appeals-canada)
 
 ---
 
