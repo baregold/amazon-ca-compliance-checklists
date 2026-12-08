@@ -1,0 +1,69 @@
+# Amazon.ca Health, Supplement & Personal-Care Compliance Checklists (Canada)
+
+Open-source operational checklists, decision tables, and machine-readable regulatory deadline data for natural health product (NHP), dietary supplement, beauty, and personal-care brands selling on **Amazon.ca** (and expanding from the US into Canada).
+
+Maintained by **[BareGold Inc.](https://baregold.ca)** (Barrie, Ontario — operating health and personal-care brands on Amazon.ca and Amazon.com since 2017) alongside **[ProductCompliance.ca](https://productcompliance.ca)** (software for preparing Health Canada Class I and Class II NHP product licence application documents).
+
+---
+
+## Free Browser Tools (No Sign-Up · 100% Local)
+
+| Tool | What It Checks | Launch |
+| --- | --- | --- |
+| **Amazon.ca NPN Classification Checker** | Separates Natural Health Products (NPN / DIN-HM), OTC Drugs (DIN), Cosmetics (CNF), Supplemented Foods, and Standard Foods with a Seller Central checklist | [Open NPN Checker →](https://baregold.ca/tools/npn-checker) |
+| **Quebec Bill 96 Readiness Checker** | Scores packaging prominence, trademark generic/descriptive terms, pre-June 1, 2025 transition stock eligibility, inserts/QR manuals, and Amazon.ca French listings (0–100) | [Open Bill 96 Checker →](https://baregold.ca/tools/quebec-bill-96-checker) |
+| **Amazon.ca FBA Landed Cost & CARM Estimator** | Models USD→CAD COGS, CUSMA/MFN duty, CBSA Value for Duty vs. Value for Tax, 5% import GST cash flow vs. CRA ITC recovery, 3PL prep, and break-even ACoS | [Open Landed Cost Estimator →](https://baregold.ca/tools/amazon-canada-landed-cost) |
+| **Break-Even ACoS & TACoS Calculator** | Computes break-even ACoS, contribution before ads, target profit ACoS, and implied TACoS in CAD or USD | [Open ACoS Calculator →](https://baregold.ca/resources/ppc-audit) |
+
+Browse all tools: **[baregold.ca/tools](https://baregold.ca/tools)** · Version française : **[Agence Amazon Canada](https://baregold.ca/fr/agence-amazon-canada)** & **[Conformité PSN, NPN et Loi 96](https://baregold.ca/fr/conformite-psn-npn-amazon-ca)**
+
+---
+
+## Key Canadian Amazon.ca Compliance Milestones (2026–2028)
+
+Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadian-amazon-deadlines.json)
+
+| Date | Authority | Rule / Milestone | Amazon.ca Impact |
+| --- | --- | --- | --- |
+| **Active now** | CBSA | **CARM Client Portal** registration mandatory for commercial importers & NRIs; RPP financial security applies if enrolling in Release Prior to Payment (50% peak monthly AR, CAD 5,000 minimum surety bond, or 100% cash deposit) | Importers cannot rely on a customs broker's bond for RPP clearance into Canadian FBA |
+| **Feb 16, 2026** | Health Canada (NNHPD) | **Foreign Site Reference Number (FSRN)** process ended; foreign warehouses removed from site licences | Foreign manufacturer/packager/labeller GMP evidence must be submitted directly on the Canadian importer's Site Licence |
+| **Jul 1, 2026** | Amazon Canada | **Amazon.ca FBA Prep & Item Labelling Services ended** (US ended Jan 1, 2026) | Every unit must be prepped, bagged, labelled, and lot/expiry marked at origin or a Canadian 3PL before reaching FBA |
+| **Jun 1, 2027** | Quebec (OQLF / Charter C-11) | **End of Bill 96 transition period** for pre-June 1, 2025 compliant stock containing untranslated generic/descriptive English words inside trademarks | New print runs, equal French prominence, Art. 51 inserts/QR manuals, and Art. 52 French listings are required **immediately** |
+| **Dec 31, 2027** | Health Canada | Recommended transition date for **sports electrolyte products in food formats** moving from NHP (NPN) to Supplemented Foods | Brands holding legacy NPNs on drink mixes / electrolyte bars should plan packaging transitions early |
+| **Jun 22, 2028** | Health Canada | **Improved NHP Labelling (Product Facts Table)** full compliance deadline | All Natural Health Products sold in Canada must carry the standardized bilingual Product Facts table format |
+
+---
+
+## Checklists in This Repository
+
+1. **[Health Canada NPN & Product Classification Checklist](./checklists/01-health-canada-npn-amazon-ca.md)** — Distinguishing NHPs, cosmetics, OTC drugs, and supplemented foods before printing labels or shipping stock.
+2. **[Quebec Bill 96 Packaging, Trademarks & Amazon.ca Listing Checklist](./checklists/02-quebec-bill-96-packaging-and-listings.md)** — Separating immediate Charter of the French Language duties from the June 1, 2027 pre-2025 inventory sell-through window.
+3. **[CBSA CARM & Cross-Border US-to-Canada FBA Supply Chain Checklist](./checklists/03-cbsa-carm-and-us-to-canada-fba-supply-chain.md)** — Importer of Record, Non-Resident Importer limits for NHPs, Site Licences, 3PL prep, and FEFO lot/expiry controls.
+4. **[Amazon.ca Suppression & Compliance Appeal Evidence Pack](./checklists/04-amazon-ca-suppression-appeal-evidence-pack.md)** — Exact Seller Central attributes, six-sided physical packaging photos, and non-NHP misclassification escalation structure.
+
+---
+
+## Long-Form Reference Guides
+
+- [How to Sell Supplements on Amazon Canada (NPN, Site Licence & FBA)](https://baregold.ca/guides/sell-supplements-amazon-canada)
+- [Quebec Bill 96 on Amazon.ca: Bilingual Labels, Trademarks & Listings](https://baregold.ca/guides/quebec-bill-96-amazon-ca-bilingual)
+- [Cross-Border Amazon Canada–US Supply Chain & CBSA CARM Guide](https://baregold.ca/guides/cross-border-amazon-canada-us-supply-chain)
+- [Amazon.ca NPN Missing or Invalid: Troubleshooting Guide](https://baregold.ca/guides/amazon-ca-npn-missing-invalid)
+- [Amazon.ca Asks for an NPN on a Non-NHP Product (Cosmetics & Foods)](https://baregold.ca/guides/amazon-ca-npn-not-an-nhp)
+- [Preparing New Class I / Class II Health Canada NHP Licence Application Docs](https://productcompliance.ca/en) *(separate BareGold software; Health Canada alone reviews applications and issues NPNs)*
+
+---
+
+## Primary Government & Platform Sources
+
+- Health Canada — [Natural Health Products Regulations (SOR/2003-196)](https://laws-lois.justice.gc.ca/eng/regulations/sor-2003-196/)
+- Health Canada — [Licensed Natural Health Products Database (LNHPD)](https://health-products.canada.ca/lnhpd-bdpsnh/index-eng.jsp)
+- Health Canada — [Natural Health Products Site Licensing](https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/site-licensing.html)
+- Health Canada — [Notification of Cosmetics (CNF)](https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/notification-of-cosmetics.html)
+- Quebec — [Charter of the French Language (C-11)](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-11) & [OQLF](https://www.oqlf.gouv.qc.ca/)
+- CBSA — [CARM (CBSA Assessment and Revenue Management)](https://www.cbsa-asfc.gc.ca/services/carm-gcra/menu-eng.html)
+- Amazon.ca Seller Central — [Drugs, drug paraphernalia and natural health products (G200164490)](https://sellercentral.amazon.ca/help/hub/reference/external/G200164490)
+
+---
+
+*Disclaimer: Practical operational checklists compiled from public Canadian regulatory rules and Amazon.ca Seller Central documentation. Not legal advice — confirm formal regulatory, customs tariff, tax, and Quebec Charter questions with qualified counsel or licensed advisers. MIT Licensed.*

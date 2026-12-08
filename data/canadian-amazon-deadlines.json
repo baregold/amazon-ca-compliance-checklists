@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-08",
+  "maintainer": {
+    "name": "BareGold Inc.",
+    "url": "https://baregold.ca",
+    "tools_url": "https://baregold.ca/tools",
+    "compliance_software_url": "https://productcompliance.ca"
+  },
+  "milestones": [
+    {
+      "id": "cbsa-carm-portal-rpp",
+      "date": "2024-10-21",
+      "status": "active",
+      "authority": "Canada Border Services Agency (CBSA)",
+      "title": "CARM Client Portal Registration & Importer RPP Financial Security",
+      "summary": "Commercial importers (including Non-Resident Importers) must register in the CBSA CARM Client Portal and delegate their customs broker electronically. Importers enrolling in Release Prior to Payment (RPP) must post their own financial security (50% of peak monthly accounts receivable with a CAD 5,000 minimum surety bond, or a 100% cash deposit).",
+      "primary_source": "https://www.cbsa-asfc.gc.ca/services/carm-gcra/menu-eng.html",
+      "baregold_tool": "https://baregold.ca/tools/amazon-canada-landed-cost"
+    },
+    {
+      "id": "amazon-us-fba-prep-ended",
+      "date": "2026-01-01",
+      "status": "active",
+      "authority": "Amazon US",
+      "title": "Amazon.com FBA Prep & Item Labelling Services Ended",
+      "summary": "Amazon ended in-house FBA prep and item labelling services for US shipments created on or after January 1, 2026; units must be prepped and labelled upstream before reaching FBA.",
+      "primary_source": "https://sellercentral.amazon.com/",
+      "baregold_guide": "https://baregold.ca/guides/cross-border-amazon-canada-us-supply-chain"
+    },
+    {
+      "id": "health-canada-fsrn-ended",
+      "date": "2026-02-16",
+      "status": "active",
+      "authority": "Health Canada (NNHPD)",
+      "title": "Foreign Site Reference Number (FSRN) Process Discontinued",
+      "summary": "Health Canada ended the FSRN process and removed the requirement to list foreign warehouses on NHP Site Licences. GMP evidence for foreign manufacturers, packagers, and labellers must be submitted directly on the Canadian importer's Site Licence.",
+      "primary_source": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/site-licensing.html",
+      "baregold_guide": "https://baregold.ca/amazon-supply-chain-canada"
+    },
+    {
+      "id": "amazon-ca-fba-prep-ended",
+      "date": "2026-07-01",
+      "status": "active",
+      "authority": "Amazon Canada",
+      "title": "Amazon.ca FBA Prep & Item Labelling Services Ended",
+      "summary": "Amazon ended in-house FBA prep and item labelling services for Canada shipments created on or after July 1, 2026. All Amazon.ca FBA units must be prepped and labelled at origin or at a Canadian 3PL warehouse.",
+      "primary_source": "https://sellercentral.amazon.ca/help/hub/reference/external/G200280280",
+      "baregold_guide": "https://baregold.ca/us-brands-amazon-canada"
+    },
+    {
+      "id": "quebec-bill-96-trademark-transition-end",
+      "date": "2027-06-01",
+      "status": "upcoming",
+      "authority": "Government of Quebec / OQLF (Charter of the French Language, C-11)",
+      "title": "End of Bill 96 Transition Period for Pre-June 2025 Compliant Stock",
+      "summary": "Generic or descriptive English words inside trademarks on product packaging must be translated into French. The June 1, 2027 transition window applies strictly to compliant stock manufactured before June 1, 2025; new print runs, equal French prominence, Art. 51 inserts/QR manuals, and Art. 52 French listings are active obligations today.",
+      "primary_source": "https://www.legisquebec.gouv.qc.ca/en/document/cs/C-11",
+      "baregold_tool": "https://baregold.ca/tools/quebec-bill-96-checker"
+    },
+    {
+      "id": "health-canada-sports-electrolytes-transition",
+      "date": "2027-12-31",
+      "status": "upcoming",
+      "authority": "Health Canada",
+      "title": "Recommended Transition Date for Food-Format Sports Electrolytes to Supplemented Foods",
+      "summary": "Health Canada encourages existing NPN holders for sports electrolyte drinks and drink-mix powders in food formats to transition from the NHP framework to the Supplemented Foods framework by December 31, 2027.",
+      "primary_source": "https://www.canada.ca/en/health-canada/services/food-nutrition/supplemented-foods.html",
+      "baregold_tool": "https://baregold.ca/tools/npn-checker"
+    },
+    {
+      "id": "health-canada-nhp-improved-labelling",
+      "date": "2028-06-22",
+      "status": "upcoming",
+      "authority": "Health Canada (NHPR SOR/2003-196)",
+      "title": "Improved NHP Labelling (Bilingual Product Facts Table) Deadline",
+      "summary": "Full compliance deadline for Natural Health Products sold in Canada to meet Health Canada's improved bilingual Product Facts table and allergen/legibility labelling requirements.",
+      "primary_source": "https://laws-lois.justice.gc.ca/eng/regulations/sor-2003-196/",
+      "baregold_guide": "https://baregold.ca/nhp-compliance"
+    }
+  ]
+}
