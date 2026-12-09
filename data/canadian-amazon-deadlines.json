@@ -5,6 +5,7 @@
     "name": "BareGold Inc.",
     "url": "https://baregold.ca",
     "tools_url": "https://baregold.ca/tools",
+    "feed_url": "https://baregold.ca/feed.xml",
     "compliance_software_url": "https://productcompliance.ca"
   },
   "milestones": [
@@ -76,6 +77,7 @@
       "title": "Recommended Transition Date for Food-Format Sports Electrolytes to Supplemented Foods",
       "summary": "Health Canada encourages existing NPN holders for sports electrolyte drinks and drink-mix powders in food formats to transition from the NHP framework to the Supplemented Foods framework by December 31, 2027.",
       "primary_source": "https://www.canada.ca/en/health-canada/services/food-nutrition/supplemented-foods.html",
+      "baregold_guide": "https://baregold.ca/guides/health-canada-supplemented-foods-amazon-ca",
       "baregold_tool": "https://baregold.ca/tools/npn-checker"
     },
     {

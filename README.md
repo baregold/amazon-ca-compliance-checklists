@@ -11,11 +11,12 @@ Maintained by **[BareGold Inc.](https://baregold.ca)** (Barrie, Ontario — oper
 | Tool | What It Checks | Launch |
 | --- | --- | --- |
 | **Amazon.ca NPN Classification Checker** | Separates Natural Health Products (NPN / DIN-HM), OTC Drugs (DIN), Cosmetics (CNF), Supplemented Foods, and Standard Foods with a Seller Central checklist | [Open NPN Checker →](https://baregold.ca/tools/npn-checker) |
+| **Amazon.ca Restricted-Claims Scanner** | Scans titles, bullets, A+ copy, and label drafts locally for Schedule A.1 disease terms, prohibited endorsement phrases, and therapeutic cosmetic/food triggers | [Open Claims Scanner →](https://baregold.ca/tools/amazon-ca-claims-checker) |
 | **Quebec Bill 96 Readiness Checker** | Scores packaging prominence, trademark generic/descriptive terms, pre-June 1, 2025 transition stock eligibility, inserts/QR manuals, and Amazon.ca French listings (0–100) | [Open Bill 96 Checker →](https://baregold.ca/tools/quebec-bill-96-checker) |
 | **Amazon.ca FBA Landed Cost & CARM Estimator** | Models USD→CAD COGS, CUSMA/MFN duty, CBSA Value for Duty vs. Value for Tax, 5% import GST cash flow vs. CRA ITC recovery, 3PL prep, and break-even ACoS | [Open Landed Cost Estimator →](https://baregold.ca/tools/amazon-canada-landed-cost) |
 | **Break-Even ACoS & TACoS Calculator** | Computes break-even ACoS, contribution before ads, target profit ACoS, and implied TACoS in CAD or USD | [Open ACoS Calculator →](https://baregold.ca/resources/ppc-audit) |
 
-Browse all tools: **[baregold.ca/tools](https://baregold.ca/tools)** · Version française : **[Agence Amazon Canada](https://baregold.ca/fr/agence-amazon-canada)** , **[Conformité PSN, NPN et Loi 96](https://baregold.ca/fr/conformite-psn-npn-amazon-ca)** & **[Loi 96 : emballage bilingue](https://baregold.ca/fr/loi-96-amazon-ca-emballage-bilingue)**
+Browse all tools: **[baregold.ca/tools](https://baregold.ca/tools)** · RSS feed: **[baregold.ca/feed.xml](https://baregold.ca/feed.xml)** · Version française : **[Agence Amazon Canada](https://baregold.ca/fr/agence-amazon-canada)**, **[Amazon PPC Canada](https://baregold.ca/fr/ppc-amazon-canada)**, **[Logistique FBA Canada](https://baregold.ca/fr/chaine-approvisionnement-amazon-canada)**, **[Conformité PSN, NPN et Loi 96](https://baregold.ca/fr/conformite-psn-npn-amazon-ca)** & **[Loi 96 : emballage bilingue](https://baregold.ca/fr/loi-96-amazon-ca-emballage-bilingue)**
 
 ---
 
@@ -43,6 +44,8 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 4. **[Amazon.ca Suppression & Compliance Appeal Evidence Pack](./checklists/04-amazon-ca-suppression-appeal-evidence-pack.md)** — Exact Seller Central attributes, six-sided physical packaging photos, and non-NHP misclassification escalation structure.
 5. **[Health Canada Site Licence & Post-FSRN Foreign GMP Checklist](./checklists/05-health-canada-site-licence-and-post-fsrn-gmp.md)** — Navigating Health Canada's February 16, 2026 FSRN discontinuation, Canadian Site-Licensed importers, and direct foreign GMP dossiers.
 6. **[Health Canada Cosmetic Notification (CNF) & 2026 Fragrance Allergens Checklist](./checklists/06-health-canada-cosmetic-notification-cnf-amazon-ca.md)** — 10-day CNF filing, Hotlist screening, April 12, 2026 fragrance allergen thresholds, and avoiding wrongful NPN suppressions.
+7. **[Amazon Supplement TIC Testing, Test Request Forms & ISO 17025 CoAs Checklist](./checklists/07-amazon-supplement-tic-testing-and-coa.md)** — Amazon Direct Product Validation via Eurofins/NSF/UL/SGS, TRF workflow, cGMP verification, and Health Canada NPN alignment.
+8. **[Health Canada Supplemented Foods & Dec 31, 2027 Sports Electrolyte Transition Checklist](./checklists/08-health-canada-supplemented-foods-amazon-ca.md)** — Bilingual SFFt panels, Caution Identifier (SFCI) specs, Dec 31, 2027 electrolyte shift off NPNs, and non-NHP appeals.
 
 ---
 
@@ -50,6 +53,8 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 
 - [How to Sell Supplements on Amazon Canada (NPN, Site Licence & FBA)](https://baregold.ca/guides/sell-supplements-amazon-canada)
 - [Health Canada Site Licence & Post-FSRN Foreign GMP Guide (Amazon.ca)](https://baregold.ca/guides/health-canada-site-licence-fsrn-amazon-ca)
+- [Amazon.ca Supplement TIC Testing, Test Request Forms & CoA Guide](https://baregold.ca/guides/amazon-ca-supplement-testing-tic-coa)
+- [Health Canada Supplemented Foods on Amazon.ca (SFFt, SFCI & 2027 Rules)](https://baregold.ca/guides/health-canada-supplemented-foods-amazon-ca)
 - [Health Canada Cosmetic Notification (CNF) & 2026 Fragrance Allergens Guide](https://baregold.ca/guides/health-canada-cosmetic-notification-amazon-ca)
 - [Quebec Bill 96 on Amazon.ca: Bilingual Labels, Trademarks & Listings](https://baregold.ca/guides/quebec-bill-96-amazon-ca-bilingual)
 - [Cross-Border Amazon Canada–US Supply Chain & CBSA CARM Guide](https://baregold.ca/guides/cross-border-amazon-canada-us-supply-chain)
