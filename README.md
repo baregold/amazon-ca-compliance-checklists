@@ -15,7 +15,7 @@ Maintained by **[BareGold Inc.](https://baregold.ca)** (Barrie, Ontario — oper
 | **Amazon.ca FBA Landed Cost & CARM Estimator** | Models USD→CAD COGS, CUSMA/MFN duty, CBSA Value for Duty vs. Value for Tax, 5% import GST cash flow vs. CRA ITC recovery, 3PL prep, and break-even ACoS | [Open Landed Cost Estimator →](https://baregold.ca/tools/amazon-canada-landed-cost) |
 | **Break-Even ACoS & TACoS Calculator** | Computes break-even ACoS, contribution before ads, target profit ACoS, and implied TACoS in CAD or USD | [Open ACoS Calculator →](https://baregold.ca/resources/ppc-audit) |
 
-Browse all tools: **[baregold.ca/tools](https://baregold.ca/tools)** · Version française : **[Agence Amazon Canada](https://baregold.ca/fr/agence-amazon-canada)** & **[Conformité PSN, NPN et Loi 96](https://baregold.ca/fr/conformite-psn-npn-amazon-ca)**
+Browse all tools: **[baregold.ca/tools](https://baregold.ca/tools)** · Version française : **[Agence Amazon Canada](https://baregold.ca/fr/agence-amazon-canada)** , **[Conformité PSN, NPN et Loi 96](https://baregold.ca/fr/conformite-psn-npn-amazon-ca)** & **[Loi 96 : emballage bilingue](https://baregold.ca/fr/loi-96-amazon-ca-emballage-bilingue)**
 
 ---
 
@@ -49,6 +49,8 @@ Machine-readable dataset: [`data/canadian-amazon-deadlines.json`](./data/canadia
 ## Long-Form Reference Guides
 
 - [How to Sell Supplements on Amazon Canada (NPN, Site Licence & FBA)](https://baregold.ca/guides/sell-supplements-amazon-canada)
+- [Health Canada Site Licence & Post-FSRN Foreign GMP Guide (Amazon.ca)](https://baregold.ca/guides/health-canada-site-licence-fsrn-amazon-ca)
+- [Health Canada Cosmetic Notification (CNF) & 2026 Fragrance Allergens Guide](https://baregold.ca/guides/health-canada-cosmetic-notification-amazon-ca)
 - [Quebec Bill 96 on Amazon.ca: Bilingual Labels, Trademarks & Listings](https://baregold.ca/guides/quebec-bill-96-amazon-ca-bilingual)
 - [Cross-Border Amazon Canada–US Supply Chain & CBSA CARM Guide](https://baregold.ca/guides/cross-border-amazon-canada-us-supply-chain)
 - [Amazon.ca NPN Missing or Invalid: Troubleshooting Guide](https://baregold.ca/guides/amazon-ca-npn-missing-invalid)

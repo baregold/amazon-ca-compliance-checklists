@@ -2,7 +2,7 @@
 
 > **Effective February 16, 2026:** Health Canada discontinued the **Foreign Site Reference Number (FSRN)** process and removed the requirement to list foreign storage-only warehouses on Canadian Site Licences. Every Canadian importer of Natural Health Products (NHPs) must now submit acceptable Part 3 GMP evidence for foreign manufacturers, packagers, and labellers directly inside its own Site Licence application or amendment.
 
-Maintained by **[BareGold Inc.](https://baregold.ca)** · See [Amazon Supply Chain in Canada](https://baregold.ca/amazon-supply-chain-canada) · [US Brand Expansion to Amazon.ca](https://baregold.ca/us-brands-amazon-canada) · [Free Amazon.ca FBA Landed Cost Estimator](https://baregold.ca/tools/amazon-canada-landed-cost)
+Maintained by **[BareGold Inc.](https://baregold.ca)** · Full guide: [Health Canada Site Licence & FSRN Rules for Amazon.ca](https://baregold.ca/guides/health-canada-site-licence-fsrn-amazon-ca) · [Amazon Supply Chain in Canada](https://baregold.ca/amazon-supply-chain-canada) · [US Brand Expansion to Amazon.ca](https://baregold.ca/us-brands-amazon-canada) · [Free Amazon.ca FBA Landed Cost Estimator](https://baregold.ca/tools/amazon-canada-landed-cost)
 
 ---
 

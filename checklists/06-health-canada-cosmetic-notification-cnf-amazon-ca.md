@@ -2,7 +2,7 @@
 
 > **Regulatory baseline:** Under Canada's *Cosmetic Regulations* (`C.R.C., c. 869`, s. 30), manufacturers and Canadian importers must file a **Cosmetic Notification Form (CNF)** within **10 days of first sale in Canada**. Effective **April 12, 2026**, listed fragrance allergens exceeding **0.001% (leave-on)** or **0.01% (rinse-off)** must be disclosed individually by INCI name on both labels and Section 5 of the CNF.
 
-Maintained by **[BareGold Inc.](https://baregold.ca)** · See [Amazon.ca Non-NHP Appeal Guide](https://baregold.ca/guides/amazon-ca-npn-not-an-nhp) · [Amazon.ca Compliance Appeals](https://baregold.ca/amazon-compliance-appeals-canada) · [Free Amazon.ca NPN Checker](https://baregold.ca/tools/npn-checker)
+Maintained by **[BareGold Inc.](https://baregold.ca)** · Full guide: [Health Canada Cosmetic Notification (CNF) for Amazon.ca](https://baregold.ca/guides/health-canada-cosmetic-notification-amazon-ca) · [Amazon.ca Non-NHP Appeal Guide](https://baregold.ca/guides/amazon-ca-npn-not-an-nhp) · [Amazon.ca Compliance Appeals](https://baregold.ca/amazon-compliance-appeals-canada) · [Free Amazon.ca NPN Checker](https://baregold.ca/tools/npn-checker)
 
 ---
 
